@@ -32,11 +32,11 @@ The lab meets weekly and operates in small teams organized by skill track (usual
     <div style="font-size: 0.85em; color: #555; margin-top: 2px;">years running</div>
   </div>
   <div style="flex: 1; min-width: 140px; padding: 16px 20px; box-shadow: inset 0 0 0 1px #ddd; border-radius: 6px; text-align: center;">
-    <div style="font-size: 1.8em; font-weight: bold; color: #7B0000;">15+</div>
+    <div style="font-size: 1.8em; font-weight: bold; color: #7B0000;">20+</div>
     <div style="font-size: 0.85em; color: #555; margin-top: 2px;">recommendation letters</div>
   </div>
   <div style="flex: 1; min-width: 140px; padding: 16px 20px; box-shadow: inset 0 0 0 1px #ddd; border-radius: 6px; text-align: center;">
-    <div style="font-size: 1.8em; font-weight: bold; color: #7B0000;">10</div>
+    <div style="font-size: 1.8em; font-weight: bold; color: #7B0000;">8</div>
     <div style="font-size: 0.85em; color: #555; margin-top: 2px;">current students</div>
   </div>
 </div>
@@ -45,7 +45,7 @@ The lab meets weekly and operates in small teams organized by skill track (usual
 
 <div style="margin-bottom: 1.4em; line-height: 1.7;">
 
-A core part of the lab experience is professional development. I work closely with students on their graduate school applications, personal statements, and career planning. I have written recommendation letters for over 15 students &mdash; for master's programs, research internships, university awards, and scholarships.
+A core part of the lab experience is professional development. I work closely with students on their graduate school applications, personal statements, and career planning. I have written over 20 recommendation letters &mdash; for master's programs, research internships, university awards, and scholarships.
 
 </div>
 

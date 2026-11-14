@@ -103,7 +103,7 @@ function toggleSection(id, btnId) {
 
 <div style="margin-bottom: 2em; line-height: 1.7;">
 
-I have been teaching at UC San Diego since Summer 2022 across the Economics Department and the Rady School of Management, <strong>three times as the instructor of record and fifteen times as a teaching assistant</strong>, across ten different courses that range from Principles of Microeconomics to the first-year PhD econometrics course. My goal as a teacher is to give students the tools of economic reasoning and data analysis appropriate to each course, whether that means preparing future economists, equipping majors for careers that demand quantitative judgment, or building economic literacy among non-majors.
+I have been teaching at UC San Diego since Summer 2022 across the Economics Department and the Rady School of Management, <strong>three times as the instructor of record and fifteen times as a teaching assistant</strong>. I have taught across ten different courses that range from Principles of Microeconomics to the core PhD Econometrics course. My primary goal as a teacher is to give students tools for organizing their thinking about how economic actors make choices. The key learning outcome I target is that students can identify the trade-offs and incentives behind the decisions they encounter in their own work and daily lives.
 
 </div>
 
