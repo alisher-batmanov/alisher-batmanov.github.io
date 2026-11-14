@@ -88,6 +88,16 @@ author_profile: true
   border-color: #7B0000;
   color: #7B0000 !important;
 }
+/* Link buttons: site-wide link rules remove the bottom border, restore it */
+a.paper-btn.paper-btn,
+a.paper-btn.paper-btn:link,
+a.paper-btn.paper-btn:visited {
+  border-bottom: 1px solid #ccc !important;
+}
+a.paper-btn.paper-btn:hover,
+a.paper-btn.paper-btn:focus {
+  border-bottom: 1px solid #7B0000 !important;
+}
 .paper-btn svg {
   flex-shrink: 0;
 }

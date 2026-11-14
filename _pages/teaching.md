@@ -63,6 +63,16 @@ author_profile: true
   border-color: #7B0000;
   color: #7B0000 !important;
 }
+/* Link buttons: site-wide link rules remove the bottom border, restore it */
+a.course-btn.course-btn,
+a.course-btn.course-btn:link,
+a.course-btn.course-btn:visited {
+  border-bottom: 1px solid #ccc !important;
+}
+a.course-btn.course-btn:hover,
+a.course-btn.course-btn:focus {
+  border-bottom: 1px solid #7B0000 !important;
+}
 .course-btn svg {
   flex-shrink: 0;
 }
