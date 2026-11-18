@@ -125,6 +125,23 @@ a.paper-btn.paper-btn:focus {
 .paper-presentations.show {
   display: block;
 }
+.paper-video {
+  display: none;
+  margin-top: 0.6em;
+  max-width: 100%;
+}
+.paper-video.show {
+  display: block;
+}
+.paper-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #000;
+}
 .paper-presentations ul {
   margin: 0;
   padding-left: 1.2em;
@@ -143,6 +160,34 @@ function toggleSection(id, btnId) {
     if (btn) btn.classList.toggle('active');
   }
 }
+/* Video panel: width matches the combined width of the button row */
+function sizeVideoToButtons(wrap) {
+  var row = wrap.parentNode.querySelector('.paper-buttons');
+  if (!row) return;
+  var btns = row.querySelectorAll('.paper-btn');
+  if (!btns.length) return;
+  var left = Infinity, right = -Infinity;
+  btns.forEach(function (b) {
+    var r = b.getBoundingClientRect();
+    left = Math.min(left, r.left);
+    right = Math.max(right, r.right);
+  });
+  wrap.style.width = Math.round(right - left) + 'px';
+}
+function toggleVideo(id, btnId) {
+  var wrap = document.getElementById(id);
+  if (!wrap) return;
+  toggleSection(id, btnId);
+  var v = wrap.querySelector('video');
+  if (wrap.classList.contains('show')) {
+    sizeVideoToButtons(wrap);
+  } else if (v) {
+    v.pause();
+  }
+}
+window.addEventListener('resize', function () {
+  document.querySelectorAll('.paper-video.show').forEach(sizeVideoToButtons);
+});
 function openJmpIfNeeded() {
   if (window.location.hash === '#show-jmp') {
     var abs = document.getElementById('mm-abstract');
@@ -190,6 +235,13 @@ My research is primarily in <strong>experimental and behavioral economics</stron
     <span class="paper-btn" id="btn-mm-abs" onclick="toggleSection('mm-abstract','btn-mm-abs')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Abstract</span>
     <span class="paper-btn" id="btn-mm-pres" onclick="toggleSection('mm-pres','btn-mm-pres')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="3" x2="22" y2="3"/><path d="M4 3v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V3"/><polyline points="8 10.5 11 7.5 13.5 9.5 16.5 6.5"/><polyline points="7.5 21 12 14 16.5 21"/></svg> Presentations</span>
     <a class="paper-btn" href="https://theeconomicmisfit.com/2026/11/13/can-we-learn-to-make-better-decisions-by-observing-others-the-promise-and-limits-of-observational-learning/" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h15a2 2 0 0 0 2-2V4a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v15a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-8a1 1 0 0 1 1-1h3"/><rect x="10" y="7" width="7" height="4"/><line x1="10" y1="15" x2="17" y2="15"/><line x1="10" y1="18" x2="14" y2="18"/></svg> The Economic Misfit Article</a>
+    <span class="paper-btn" id="btn-mm-vid" onclick="toggleVideo('mm-video','btn-mm-vid')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg> Video Summary</span>
+  </div>
+  <div class="paper-video" id="mm-video">
+    <video controls preload="none" playsinline poster="/images/jmp_video_poster.jpg">
+      <source src="/files/Alisher_JMP_Video.mp4" type="video/mp4">
+      Your browser does not support embedded video. <a href="/files/Alisher_JMP_Video.mp4">Download the video</a>.
+    </video>
   </div>
   <div class="paper-abstract" id="mm-abstract">
     Behavioral biases in decision-making are widespread and often persist despite experience and transparent feedback. This paper examines whether exposure to others' optimal decisions can correct initial misconceptions and facilitate learning in an environment where departures from the theoretical benchmark arise from neglecting an informative signal in a worker hiring task. Using a laboratory experiment, I show that such exposure substantially improves the quality of one's own decisions. The analysis of the underlying mechanisms shows that this improvement is not driven by indiscriminate imitation, as responses to exposure are <em>asymmetric</em> in the quality of observed choices, pointing instead to selective adoption of observed behavior. Adopting others' decisions selectively, however, need not reflect an understanding of <em>why</em> those decisions are optimal, so I further evaluate the transfer of these learning gains to a modified environment once exposure ends. The main result of the paper is that learning from others is <em>fragile</em>: the improvements do not survive a change in the environment's primitives, and the acquired gains from exposure dissipate entirely. Comparing these effects with those of explicit guidance further underscores the limits of social exposure as an effective policy tool. These findings highlight the dual role of observational learning: while it can enhance the incidence of optimal behavior, the improvements it generates often fail to generalize beyond the observed context.
