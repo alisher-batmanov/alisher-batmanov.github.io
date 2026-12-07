@@ -95,6 +95,54 @@ a.course-btn.course-btn:focus {
 .course-evals ul li {
   margin-bottom: 0.5em;
 }
+/* ── Document buttons (evaluation summary, full reports, dossier) ── */
+.doc-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 2.5em;
+  line-height: 1.25;
+}
+.doc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #7B0000 !important;
+  font-weight: 700;
+  font-size: 0.88em;
+  text-decoration: none !important;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+}
+@media (max-width: 600px) {
+  .doc-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+.doc-btn:hover,
+.doc-btn:focus {
+  border-color: #7B0000;
+  background: rgba(123,0,0,0.05);
+}
+/* Link buttons: site-wide link rules override the color and remove the bottom border, restore both */
+a.doc-btn.doc-btn,
+a.doc-btn.doc-btn:link,
+a.doc-btn.doc-btn:visited {
+  color: #7B0000 !important;
+  border-bottom: 1px solid #ccc !important;
+}
+a.doc-btn.doc-btn:hover,
+a.doc-btn.doc-btn:focus {
+  color: #7B0000 !important;
+  border-bottom: 1px solid #7B0000 !important;
+}
+.doc-btn svg {
+  flex-shrink: 0;
+}
 </style>
 
 <script>
@@ -117,13 +165,10 @@ I have been teaching at UC San Diego since Summer 2022 across the Economics Depa
 
 </div>
 
-<div onclick="window.open('/files/Alisher_Teaching_Eval_Summary.pdf','_blank');" onmouseover="this.style.boxShadow='inset 0 0 0 1px #7B0000'; document.getElementById('evals-summary-arrow').style.color='#7B0000';" onmouseout="this.style.boxShadow='inset 0 0 0 1px #ccc'; document.getElementById('evals-summary-arrow').style.color='#7B0000';" style="display: flex; align-items: center; gap: 16px; padding: 14px 20px; box-shadow: inset 0 0 0 1px #ccc; border-radius: 6px; cursor: pointer; margin-bottom: 2.5em; transition: all 0.2s ease-in-out;">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7B0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-  <div style="flex: 1;">
-    <div style="font-weight: 700; color: #7B0000;">Summary of Teaching Evaluations</div>
-    <div style="font-size: 0.88em; color: #555; margin-top: 2px;">Student ratings, department benchmarks, and selected comments from students and faculty.</div>
-  </div>
-  <div id="evals-summary-arrow" style="font-weight: 700; color: #7B0000; white-space: nowrap; font-size: 0.95em;">View PDF &rarr;</div>
+<div class="doc-buttons">
+  <a class="doc-btn" href="/files/Alisher_Teaching_Eval_Summary.pdf" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Summary of Teaching Evaluations</span></a>
+  <a class="doc-btn" href="/files/Alisher_Teaching_Evals_Full_Reports.pdf" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><line x1="9" y1="11" x2="15" y2="11"/><line x1="9" y1="15" x2="15" y2="15"/><line x1="9" y1="19" x2="13" y2="19"/></svg><span>Full Evaluation Reports</span></a>
+  <a class="doc-btn" href="/files/Alisher_Teaching_Dossier.pdf" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>Teaching Dossier</span></a>
 </div>
 
 <div class="teaching-section-label">Course Instructor</div>
