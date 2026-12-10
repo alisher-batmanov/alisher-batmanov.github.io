@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 
-[📄 Download my CV (PDF)](/files/CV_Alisher_2026_07.pdf)
+[📄 Download my CV (PDF)](/files/Alisher_CV.pdf)
 
 {% include base_path %}
 
