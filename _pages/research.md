@@ -313,6 +313,26 @@ My research is primarily in <strong>experimental and behavioral economics</stron
 <div class="research-section-label">Working Papers</div>
 
 <div class="paper-block">
+  <div class="paper-title" style="cursor: pointer;" onclick="window.open('/files/BKV_working_paper.pdf','_blank');" onmouseover="this.style.textDecoration='underline';" onmouseout="this.style.textDecoration='none';">"Learning to Ignore Irrelevant Contingencies: An Experiment"</div>
+  <div class="paper-authors">Alisher Batmanov, <a href="https://sites.google.com/site/jbkimecon/" target="_blank">Jeongbin Kim</a> and <a href="https://sites.google.com/site/emanuelvespa/" target="_blank">Emanuel Vespa</a></div>
+  <div class="paper-buttons">
+    <span class="paper-btn" id="btn-lct-abs" onclick="toggleSection('lct-abstract','btn-lct-abs')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Abstract</span>
+    <span class="paper-btn" id="btn-lct-pres" onclick="toggleSection('lct-pres','btn-lct-pres')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="3" x2="22" y2="3"/><path d="M4 3v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V3"/><polyline points="8 10.5 11 7.5 13.5 9.5 16.5 6.5"/><polyline points="7.5 21 12 14 16.5 21"/></svg> Presentations</span>
+    <a class="paper-btn" href="/files/BKV_Procedures_Appendix.pdf" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg> Procedures Appendix</a>
+  </div>
+  <div class="paper-abstract" id="lct-abstract">
+Identifying and discarding irrelevant contingencies is a crucial component of theoretical analysis. A contingency may be irrelevant because it occurs with probability zero or because the agent's payoff is unaffected by their choice. While the literature has documented that people often struggle to ignore irrelevant contingencies, it remains unclear whether difficulties with learning to ignore them depend on what makes them irrelevant. In this paper, we design an experiment to address this question. Our main finding is that participants are more likely to learn to ignore probability-zero contingencies than contingencies in which their payoff is independent of their choice.
+</div>
+  <div class="paper-presentations" id="lct-pres">
+    <ul>
+      <li>Economic Science Association (ESA) North American Meeting (Charlottesville 2026)</li>
+      <li>Behavioral &amp; Experimental Economics Student Conference (UC Santa Barbara 2025)</li>
+      <li>Economic Science Association (ESA) North American Meeting (Tucson 2025)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="paper-block">
   <div class="paper-title" style="cursor: pointer;" onclick="window.open('/files/BG_working_paper.pdf','_blank');" onmouseover="this.style.textDecoration='underline';" onmouseout="this.style.textDecoration='none';">"Information versus Interpretation: Evidence from an Experiment on Persuasion"</div>
   <div class="paper-authors">Alisher Batmanov and <a href="https://sites.google.com/view/bridgetgalaty" target="_blank">Bridget Galaty</a></div>
   <div class="paper-buttons">
@@ -325,26 +345,6 @@ My research is primarily in <strong>experimental and behavioral economics</stron
   <div class="paper-presentations" id="narr-pres">
     <ul>
       <li>Economic Science Association (ESA) World Meeting (Los Angeles 2026)</li>
-      <li>Behavioral &amp; Experimental Economics Student Conference (UC Santa Barbara 2025)</li>
-    </ul>
-  </div>
-</div>
-
-<div class="paper-block">
-  <div class="paper-title">"Learning to Ignore Irrelevant Contingencies: An Experiment"</div>
-  <div class="paper-authors">Alisher Batmanov, <a href="https://sites.google.com/site/jbkimecon/" target="_blank">Jeongbin Kim</a> and <a href="https://sites.google.com/site/emanuelvespa/" target="_blank">Emanuel Vespa</a></div>
-  <div class="paper-status"><em>Draft available upon request</em></div>
-  <div class="paper-buttons">
-    <span class="paper-btn" id="btn-lct-abs" onclick="toggleSection('lct-abstract','btn-lct-abs')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Abstract</span>
-    <span class="paper-btn" id="btn-lct-pres" onclick="toggleSection('lct-pres','btn-lct-pres')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="3" x2="22" y2="3"/><path d="M4 3v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V3"/><polyline points="8 10.5 11 7.5 13.5 9.5 16.5 6.5"/><polyline points="7.5 21 12 14 16.5 21"/></svg> Presentations</span>
-  </div>
-  <div class="paper-abstract" id="lct-abstract">
-Identifying and discarding irrelevant contingencies is a crucial component of theoretical analysis. A contingency may be irrelevant because it occurs with probability zero or because the agent's payoff is unaffected by their choice. While the literature has documented that people often struggle to ignore irrelevant contingencies, it remains unclear whether difficulties with learning to ignore them depend on what makes them irrelevant. In this paper, we design an experiment to address this question. Our main finding is that participants are more likely to learn to ignore probability-zero contingencies than contingencies in which their payoff is independent of their choice.
-</div>
-  <div class="paper-presentations" id="lct-pres">
-    <ul>
-      <li>Economic Science Association (ESA) North American Meeting (Charlottesville 2026)</li>
-      <li>Economic Science Association (ESA) North American Meeting (Tucson 2025)</li>
       <li>Behavioral &amp; Experimental Economics Student Conference (UC Santa Barbara 2025)</li>
     </ul>
   </div>
